@@ -2,7 +2,6 @@
 
 {
   imports = [
-    inputs.noctalia.homeModules.default
     inputs.zen-browser.homeModules.twilight
 
     ./programs/git.nix

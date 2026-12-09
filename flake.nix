@@ -11,10 +11,6 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
-    noctalia = {
-      url = "github:noctalia-dev/noctalia/cachix";
-    };
-
     zen-browser = {
       url = "github:0xc000022070/zen-browser-flake";
       inputs.nixpkgs.follows = "nixpkgs";
@@ -22,7 +18,7 @@
     };
   };
 
-  outputs = { self, nixpkgs, home-manager, noctalia, zen-browser, ... }@inputs:
+  outputs = { self, nixpkgs, home-manager, zen-browser, ... }@inputs:
   {
     nixosConfigurations."nixos-btw" = nixpkgs.lib.nixosSystem {
       system = "x86_64-linux";
