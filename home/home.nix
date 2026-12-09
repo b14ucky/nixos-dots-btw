@@ -20,7 +20,7 @@
 
   home.username = "dominik-btw";
   home.homeDirectory = "/home/dominik-btw";
-  home.sessionPath = [ "$HOME/.local/bin" ];
+  home.sessionPath = [ "$HOME/.local/bin" "$HOME/.laravel/bin"];
 
   programs.home-manager.enable = true;
 
