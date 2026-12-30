@@ -18,18 +18,10 @@
       useOSProber = false;
     };
   };
-  
-  boot.loader.grub.extraEntries = ''
-    menuentry "Arch Linux" {
-      insmod fat
-      insmod ext2
 
-      search --fs-uuid --set=root 8CA8-7DDB
-
-      linux /vmlinuz-linux root=UUID=ae12f114-172d-4eea-8982-d690bd3cfa90 rw
-      initrd /initramfs-linux.img
-    }
-  '';
+  swapDevices = [
+    { device = "/var/lib/swapfile"; size = 8 * 1024; }
+  ];
 
   console = {
     earlySetup = true;
