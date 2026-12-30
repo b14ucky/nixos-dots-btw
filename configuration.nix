@@ -49,8 +49,8 @@
       SSID = "i use nixos btw";
       PASSPHRASE = "j@np@wel2";
 
-      IEEE80211N = true;
-      IEEE80211AC = true;
+      IEEE80211N = 1;
+      IEEE80211AC = 1;
     };
   };
 
