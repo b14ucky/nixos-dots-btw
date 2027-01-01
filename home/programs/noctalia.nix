@@ -54,8 +54,10 @@
 
       shell = {
         launcher = {
-          session_search = true;
+          layout = "simple";
           categories = false;
+
+          providers.session.global = true;
         };
 
         panel.open_near_click_control_center = true;
