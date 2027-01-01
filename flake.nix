@@ -16,6 +16,11 @@
       inputs.nixpkgs.follows = "nixpkgs";
       inputs.home-manager.follows = "home-manager";
     };
+
+    mystify = {
+      url = "github:Angelydapeely56/Mystify";
+      flake = false;
+    };
   };
 
   outputs = { self, nixpkgs, home-manager, zen-browser, ... }@inputs:

@@ -16,6 +16,7 @@
     ./programs/noctalia.nix
     ./programs/gh.nix
     ./programs/rust.nix
+    ./programs/mystify.nix
   ];
 
   home.username = "dominik-btw";

@@ -20,6 +20,22 @@
         "type": "github"
       }
     },
+    "mystify": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1798836746,
+        "narHash": "sha256-38g/E9t4YuFARQtzNlUmK7J9lL4jvRX/M8RrH3zP9e4=",
+        "owner": "Angelydapeely56",
+        "repo": "Mystify",
+        "rev": "159b6782f52b6abe200bdf1f3ef66215e0bff504",
+        "type": "github"
+      },
+      "original": {
+        "owner": "Angelydapeely56",
+        "repo": "Mystify",
+        "type": "github"
+      }
+    },
     "nixpkgs": {
       "locked": {
         "lastModified": 1796087880,
@@ -39,6 +55,7 @@
     "root": {
       "inputs": {
         "home-manager": "home-manager",
+        "mystify": "mystify",
         "nixpkgs": "nixpkgs",
         "zen-browser": "zen-browser"
       }

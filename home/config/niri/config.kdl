@@ -63,13 +63,13 @@ window-rule {
 }
 
 window-rule {
-    match app-id=r#"Spotify$"#
+    match app-id=r#"mystify$"#
     open-on-workspace "spotify"
     open-maximized-to-edges true
 }
 
 window-rule {
-    match at-startup=true app-id=r#"Spotify$"#
+    match at-startup=true app-id=r#"mystify$"#
     open-on-workspace "spotify"
     open-maximized-to-edges true
 }
