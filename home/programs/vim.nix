@@ -19,6 +19,7 @@ in
       lightline-vim
       tokyonight-vim
       vim-commentary
+      auto-pairs
     ];
 
     extraConfig = ''
