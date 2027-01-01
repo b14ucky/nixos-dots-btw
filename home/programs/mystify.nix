@@ -44,7 +44,14 @@ in
 
     xdg.desktopEntries.mystify = {
       name = "Mystify";
+      genericName = "Music Player";
+      comment = "Listen to Spotify";
+      icon = "${inputs.mystify}/assets/logo-256.png";
       exec = "${mystify}/bin/Mystify";
       categories = [ "Audio" "Music" "Player" ];
+      settings = {
+        Keywords = "spotify;music;player";
+        StartupWMClass = "mystify";
+      };
     };
   }
